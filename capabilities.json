@@ -1,0 +1,8 @@
+{
+    "platformName": "Android",
+    "platformVersion": "13",
+    "deviceName": "Motorola",
+    "udid": "ZY32JM5C8M",
+    "automationName": "UiAutomator2",
+    "noReset": true
+}
